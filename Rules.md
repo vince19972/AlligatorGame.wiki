@@ -20,6 +20,10 @@ Customize "Punishment" before the game start?
 A Points System for the players.
 
 
+
+
+
+
 #  🐊 🐊Rule No.2 🐊 🐊
 ## 1. Collaboration Game (Teeth = Users + 1)
 ### 
