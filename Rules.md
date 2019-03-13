@@ -15,6 +15,7 @@ The user who choose the "bad teeth" will be the "loser", others will be safe.
 ## Future Think
 ### 
 Customize "Punishment" before the game start?
+
 A Points System for the players.
 
 
@@ -42,4 +43,5 @@ It is a pass or fail game. Either all the users will win, or all the users will 
 ## Future Think
 ### 
 Maybe too hard to win. Probably add some hint for the bad teeth.
+
 Maybe there will be several levels for the game.
