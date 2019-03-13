@@ -2,6 +2,7 @@
 ## 1. Competition Game  (Teeth = Users)
 ###  
 The number of teeth (buttons) equals the number of users. 
+
 e.g. 10 users will have 10 teeth to play with.
 
 ## 2. **No** Time Limitation
@@ -23,6 +24,7 @@ A Points System for the players.
 ## 1. Collaboration Game (Teeth = Users + 1)
 ### 
 The number of teeth (buttons) will be one more than the number of users. 
+
 e.g. 10 users will have 11 teeth to play with.
 
 ## 2. Time Limitation
