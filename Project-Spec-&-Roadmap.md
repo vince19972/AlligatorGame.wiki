@@ -17,8 +17,8 @@ This document is supposed to provide detail specifications of the project for de
 - Diagram is stored in [Google Doc](https://docs.google.com/document/d/1Sc_ogVRoZaREDrrYulkaKq6j4jTRAk_iP0kFojyVNYI/edit?usp=sharing)
 
 ### 3. User Interface
-
-*TBD*    
+- UI Design is stored in 
+![](https://github.com/vince19972/AlligatorGame/blob/develop/UI_Design/UI_Version1.png)
 
 
 # 🎯 Roadmap
