@@ -18,7 +18,7 @@ This document is supposed to provide detail specifications of the project for de
 
 ### 3. User Interface
 - Initial visual design
-(https://github.com/vince19972/AlligatorGame/blob/develop/UI_Design/UI_Version1.png)
+![](https://github.com/vince19972/AlligatorGame/blob/develop/UI_Design/UI_Version1.png)
 
 
 # 🎯 Roadmap
