@@ -30,7 +30,7 @@ e.g. 10 users will have 11 teeth to play with.
 
 ## 2. Time Limitation
 ### 
-When game start, there will a global timer for all the users. (~30s - 1min?) Users have to leave one teeth to be not clicked on within the limited time.
+When game start, there will a global timer for all the users. (~30s - 1min?) Users have to leave one tooth to be not clicked on within the limited time.
 
 ## 3. Winner vs Loser
 ### 
