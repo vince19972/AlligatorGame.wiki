@@ -1,2 +1,1 @@
-![](https://github.com/vince19972/AlligatorGame/blob/master/DesignAssets/UI_Design/UI_Horizontal.png)
 ![](https://github.com/vince19972/AlligatorGame/blob/master/DesignAssets/UI_Design/UI_Version1.png)
