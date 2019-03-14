@@ -6,15 +6,15 @@ This document is supposed to provide detail specifications of the project for de
 
 
 
-# 📚 Design
+# 📚 Design doc
 
 ### 1. Game Rule
 
-*TBD*
+- Rule draft is [here](https://github.com/vince19972/AlligatorGame/wiki/Rules)
 
 ### 2. User Flow
 
-*TBD*
+- Diagram is stored in [Google Doc](https://docs.google.com/document/d/1Sc_ogVRoZaREDrrYulkaKq6j4jTRAk_iP0kFojyVNYI/edit?usp=sharing)
 
 ### 3. User Interface
 
