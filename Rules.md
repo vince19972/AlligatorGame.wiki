@@ -37,11 +37,11 @@ When game start, there will a global timer for all the users. (~30s - 1min?) Use
 It is a pass or fail game. Either all the users will win, or all the users will lose.
 
 **TO WIN:**
-1. Left the one "bad teeth" within limited time.
+1. Left the one "bad tooth" within limited time.
 
 **TO LOSE:**
 1. Time out, and clicked teeth number less than total number of user.
-2. Left a "good teeth".
+2. Left a "good tooth".
 
 ## Future Think
 ### 
